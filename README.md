@@ -1,12 +1,38 @@
-# 🥪 The Jaffle Shop 🦘
+# 🥪 The Jaffle Shop Analytics Project 🦘
 
-_powered by the dbt Fusion engine_
+This project implements a dbt-based analytics workflow for a fictional restaurant business, transforming raw source data into structured, query-ready models for analysis.
 
-Welcome! This is a sandbox project for exploring the basic functionality of Fusion. It's based on a fictional restaurant called the Jaffle Shop that serves [jaffles](https://en.wikipedia.org/wiki/Pie_iron).
+The workflow covers customer activity, order history, product data, and store-level information. It is organized into staging models for raw data preparation and mart models for business-facing analytics, with tests and documentation included to support reliability and maintainability.
 
-To get started:
-1. Set up your database connection in `~/.dbt/profiles.yml`. If you got here by running `dbt init`, you should already be good to go.
-2. Run `dbt build`. That's it!
+## Project overview
 
-> [!NOTE]
-> If you're brand-new to dbt, we recommend starting with the [dbt Learn](https://learn.getdbt.com/) platform. It's a free, interactive way to learn dbt, and it's a great way to get started if you're new to the tool.
+The repository contains a complete dbt project structure for building and validating analytical models. It demonstrates how raw transactional and reference data can be cleaned, standardized, and modeled into datasets that are suitable for reporting and downstream analysis.
+
+## What the project includes
+
+- Staging models for preparing source data
+- Mart models for customer, order, and product-level analysis
+- dbt tests to validate key assumptions
+- Documentation for model purpose and structure
+- A simple project setup for local execution
+
+## Tech stack
+
+- dbt Fusion
+- SQL
+- Git
+
+## Getting started
+
+1. Configure your database connection in `~/.dbt/profiles.yml`.
+2. Install project dependencies with `dbt deps`.
+3. Run the project with `dbt build`.
+
+## Project structure
+
+- `models/staging/` contains source preparation models
+- `models/marts/` contains business-level analytics models
+- `seeds/` contains sample data used by the project
+- `macros/` contains reusable SQL logic
+
+This project is intended to show practical dbt development practices in a clear, structured, and reusable analytics pipeline.
